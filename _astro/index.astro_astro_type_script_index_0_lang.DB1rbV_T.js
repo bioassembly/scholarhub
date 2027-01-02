@@ -1,0 +1,1 @@
+import{t as e}from"./deadlines.C77FNcKB.js";e(document.querySelector(`[data-agenda]`));

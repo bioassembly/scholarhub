@@ -1,0 +1,1 @@
+import{n as e}from"./deadlines.C77FNcKB.js";e(document.querySelectorAll(`[data-month-page] [data-agenda-row]`));

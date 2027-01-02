@@ -1,0 +1,1 @@
+import{t as e}from"./rankings.DPkGqt0z.js";e(document.querySelector(`[data-ranking]`));

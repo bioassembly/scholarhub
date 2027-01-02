@@ -1,0 +1,2737 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ScholarHub//Scholarship Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bachelor's scholarship deadlines
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:yale-undergraduate-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deadline: Yale International Undergraduate Aid (Yale University) ·
+  Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/yale-undergraduate-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/yale-undergraduat
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:johns-hopkins-financial-aid-deadline-early-decision-ii-and-regular-deci
+ sion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deadline: Johns Hopkins University International Financial Aid (Joh
+ ns Hopkins University) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/johns-hopkins-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/johns-hopkins-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cornell-university-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deadline: Cornell University International Financial Aid (Cornell U
+ niversity) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/cornell-university-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/cornell-universit
+ y-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-undergraduate-financial-aid-deadline-regular-action@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: MIT International Undergraduate Aid (MIT) · Regular Acti
+ on
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/mit-undergraduate-financ
+ ial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mit-undergraduate
+ -financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caltech-undergraduate-financial-aid-deadline-regular-decision@scholarhu
+ b
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Caltech International Undergraduate Aid (Caltech) · Regu
+ lar Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/caltech-undergraduate-fi
+ nancial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/caltech-undergrad
+ uate-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:notre-dame-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Notre Dame Need-Based Aid (University of Notre Dame) · R
+ egular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/notre-dame-financial-aid
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/notre-dame-financ
+ ial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:duke-karsh-international-scholars-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Duke Karsh International Scholars Program (Duke Universit
+ y) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/duke-karsh-international
+ -scholars/
+URL:https://bioassembly.github.io/scholarhub/scholarships/duke-karsh-intern
+ ational-scholars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:babson-global-scholars-deadline-early-decision-ii-and-regular-decision@
+ scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Babson Global Scholars Program (Babson College) · Early 
+ Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/babson-global-scholars/
+URL:https://bioassembly.github.io/scholarhub/scholarships/babson-global-sch
+ olars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:duke-kunshan-full-scholarship-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: DKU Global Leaders Full Scholarship (Duke Kunshan Univers
+ ity) · Regular decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/duke-kunshan-full-schola
+ rship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/duke-kunshan-full
+ -scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sutd-asean-undergraduate-scholarship-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Opens: SUTD ASEAN Undergraduate Scholarship (Singapore University o
+ f Technology and Design)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/sutd-asean-undergraduate-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/sutd-asean-underg
+ raduate-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sutd-rainmaker-international-scholarship-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Opens: SUTD Rainmaker (International) Scholarship (Singapore Univer
+ sity of Technology and Design)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/sutd-rainmaker-international-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/sutd-rainmaker-in
+ ternational-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:swarthmore-college-financial-aid-deadline-winter-early-decision-and-reg
+ ular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Swarthmore College International Financial Aid (Swarthmor
+ e College) · Winter Early Decision and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/swarthmore-college-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/swarthmore-colleg
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:middlebury-college-financial-aid-deadline-early-decision-ii-and-regular
+ -decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Middlebury College International Financial Aid (Middlebur
+ y College) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/middlebury-college-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/middlebury-colleg
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:northwestern-university-financial-aid-deadline-regular-decision@scholar
+ hub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Northwestern University International Financial Aid (Nort
+ hwestern University) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/northwestern-university-
+ financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/northwestern-univ
+ ersity-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:davidson-college-financial-aid-deadline-early-decision-ii@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Davidson College International Financial Aid (Davidson Co
+ llege) · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/davidson-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/davidson-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tufts-university-financial-aid-deadline-early-decision-ii-and-regular-d
+ ecision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Tufts University International Financial Aid (Tufts Unive
+ rsity) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/tufts-university-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/tufts-university-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:washu-financial-aid-deadline-early-decision-ii-and-regular-decision@sch
+ olarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: WashU International Financial Aid (Washington University 
+ in St. Louis) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/washu-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/washu-financial-a
+ id/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hamilton-college-financial-aid-deadline-early-decision-ii-and-regular-d
+ ecision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Hamilton College International Financial Aid (Hamilton Co
+ llege) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/hamilton-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/hamilton-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stanford-undergraduate-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Stanford International Undergraduate Aid (Stanford Univer
+ sity) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/stanford-undergraduate-a
+ id/
+URL:https://bioassembly.github.io/scholarhub/scholarships/stanford-undergra
+ duate-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brown-university-international-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Brown University Need-Blind International Aid (Brown Univ
+ ersity) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/brown-university-interna
+ tional-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/brown-university-
+ international-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amherst-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Amherst College International Financial Aid (Amherst Coll
+ ege) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/amherst-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/amherst-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bowdoin-college-financial-aid-deadline-early-decision-2-regular-decisio
+ n@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Bowdoin College International Financial Aid (Bowdoin Coll
+ ege) · Early Decision 2\; Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/bowdoin-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bowdoin-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-and-lee-financial-aid-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Admission deadline: Washington and Lee Financial Aid and Johnson Sc
+ holarship (Washington and Lee University)
+DESCRIPTION:Early Decision 2 and Regular Decision applications are due by 5
+  January 2027. This university application comes before the scholarship. C
+ onfirm the exact time and timezone on the official page.\nhttps://bioassem
+ bly.github.io/scholarhub/scholarships/washington-and-lee-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/washington-and-le
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nyu-abu-dhabi-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: NYU Abu Dhabi Financial Support (NYU Abu Dhabi) · Regula
+ r Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/nyu-abu-dhabi-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/nyu-abu-dhabi-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nyu-shanghai-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: NYU Shanghai Financial Aid (NYU Shanghai) · Regular Deci
+ sion
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/nyu-shanghai-financial-a
+ id/
+URL:https://bioassembly.github.io/scholarhub/scholarships/nyu-shanghai-fina
+ ncial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oberlin-college-financial-aid-deadline-early-decision-ii@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Oberlin College International Financial Aid (Oberlin Coll
+ ege and Conservatory) · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/oberlin-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/oberlin-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grinnell-college-financial-aid-deadline-early-decision-ii@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Grinnell College International Financial Aid (Grinnell Co
+ llege) · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/grinnell-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/grinnell-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smith-college-financial-aid-deadline-early-decision-ii@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Smith College International Financial Aid (Smith College)
+  · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/smith-college-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/smith-college-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mount-holyoke-college-financial-aid-deadline-early-decision-ii@scholarh
+ ub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Mount Holyoke College International Financial Aid (Mount 
+ Holyoke College) · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/mount-holyoke-college-fi
+ nancial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mount-holyoke-col
+ lege-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:upenn-undergraduate-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Penn International Undergraduate Aid (University of Penns
+ ylvania) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/upenn-undergraduate-fina
+ ncial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/upenn-undergradua
+ te-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:harvey-mudd-college-financial-aid-deadline-early-decision-ii-and-regula
+ r-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Harvey Mudd College International Financial Aid (Harvey M
+ udd College) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/harvey-mudd-college-fina
+ ncial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/harvey-mudd-colle
+ ge-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:whitman-college-financial-aid-deadline-early-decision-ii@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Whitman College International Financial Aid (Whitman Coll
+ ege) · Early Decision II
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/whitman-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/whitman-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aalto-university-scholarship-opens-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Opens: Aalto University Excellence Scholarship (Aalto University) 
+ · Bachelor's
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/aalto-university-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/aalto-university-
+ scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tampere-university-scholarship-opens-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Opens: Tampere University Scholarship (Tampere University) · Bache
+ lor's
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/tampere-university-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/tampere-universit
+ y-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pomona-college-financial-aid-deadline-early-decision-ii-and-regular-dec
+ ision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Pomona College International Financial Aid (Pomona Colleg
+ e) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/pomona-college-financial
+ -aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/pomona-college-fi
+ nancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skidmore-college-financial-aid-deadline-early-decision-ii-and-regular-d
+ ecision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Skidmore College International Financial Aid (Skidmore Co
+ llege) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/skidmore-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/skidmore-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alberta-international-distinction-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: President's International Distinction Scholarship (Univer
+ sity of Alberta)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/alberta-international-di
+ stinction-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/alberta-internati
+ onal-distinction-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:turkiye-burslari-scholarships-opens-2027-applications@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Opens: Türkiye Scholarships (Türkiye Bursları) (Republic of Tür
+ kiye (YTB)) · 2027 applications
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/turkiye-burslari-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/turkiye-burslari-
+ scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline-bangladesh@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (China Scholarship C
+ ouncil) · Bangladesh
+DESCRIPTION:Each embassy sets its own closing date. Confirm the exact time 
+ and timezone on the official page.\nhttps://bioassembly.github.io/scholarh
+ ub/scholarships/chinese-government-scholarship-csc/
+URL:https://bioassembly.github.io/scholarhub/scholarships/chinese-governmen
+ t-scholarship-csc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:claremont-mckenna-college-financial-aid-deadline-early-decision-ii-and-
+ regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Claremont McKenna College Need-Based Aid (Claremont McKen
+ na College) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/claremont-mckenna-colleg
+ e-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/claremont-mckenna
+ -college-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bates-college-financial-aid-deadline-early-decision-ii-and-regular-deci
+ sion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Bates College International Financial Aid (Bates College)
+  · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/bates-college-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bates-college-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-ugrad-exchange-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Global UGRAD Exchange (US Department of State)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/global-ugrad-exchange/
+URL:https://bioassembly.github.io/scholarhub/scholarships/global-ugrad-exch
+ ange/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:davidson-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Davidson College International Financial Aid (Davidson Co
+ llege) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/davidson-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/davidson-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-global-undergraduate-scholarship-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Admission deadline: UCL Global Undergraduate Scholarship (UCL)
+DESCRIPTION:UCAS equal-consideration date\, 18:00 UK time. You must apply t
+ o UCL before you can fill in the scholarship form. This university applica
+ tion comes before the scholarship. Confirm the exact time and timezone on 
+ the official page.\nhttps://bioassembly.github.io/scholarhub/scholarships/
+ ucl-global-undergraduate-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucl-global-underg
+ raduate-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sciences-po-emile-boutmy-deadline-bachelor-s-non-french-schools@scholar
+ hub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: Émile Boutmy Scholarship (Sciences Po) · Bachelor's\, n
+ on-French schools
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/sciences-po-emile-boutmy
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/sciences-po-emile
+ -boutmy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-think-big-scholarships-admission-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Admission deadline: University of Bristol Think Big Scholarships (U
+ niversity of Bristol) · Bachelor's
+DESCRIPTION:Undergraduates only: UCAS equal-consideration date\, 18:00 UK t
+ ime. Master's applicants just need to apply for the course before the scho
+ larship. This university application comes before the scholarship. Confirm
+  the exact time and timezone on the official page.\nhttps://bioassembly.gi
+ thub.io/scholarhub/scholarships/bristol-think-big-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bristol-think-big
+ -scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kaist-international-scholarship-deadline-undergraduate-regular@scholarh
+ ub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: KAIST Scholarship for International Students (KAIST) · U
+ ndergraduate\, Regular
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/kaist-international-scho
+ larship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/kaist-internation
+ al-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-and-lee-financial-aid-deadline-aid-forms-early-decision-2@sc
+ holarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Washington and Lee Financial Aid and Johnson Scholarship 
+ (Washington and Lee University) · Aid forms\, Early Decision 2
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/washington-and-lee-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/washington-and-le
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wesleyan-university-financial-aid-deadline-early-decision-ii-and-regula
+ r-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Wesleyan University Need-Based Aid (Wesleyan University) 
+ · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/wesleyan-university-fina
+ ncial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/wesleyan-universi
+ ty-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soka-opportunity-plan-deadline-regular-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Soka Opportunity Plan (Soka University of America) · Reg
+ ular Admission
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/soka-opportunity-plan/
+URL:https://bioassembly.github.io/scholarhub/scholarships/soka-opportunity-
+ plan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lund-university-global-scholarship-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission deadline: Lund University Global Scholarship (Lund Univer
+ sity)
+DESCRIPTION:University application via universityadmissions.se. Fee and doc
+ uments are due by 1 February 2027. This university application comes befor
+ e the scholarship. Confirm the exact time and timezone on the official pag
+ e.\nhttps://bioassembly.github.io/scholarhub/scholarships/lund-university-
+ global-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/lund-university-g
+ lobal-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gothenburg-axel-adler-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Axel Adler Scholarship (University of Gothenburg)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/gothenburg-axel-adler-sc
+ holarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/gothenburg-axel-a
+ dler-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:umea-university-scholarship-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission deadline: Umeå University Scholarship (Umeå University)
+DESCRIPTION:This university application comes before the scholarship. Confi
+ rm the exact time and timezone on the official page.\nhttps://bioassembly.
+ github.io/scholarhub/scholarships/umea-university-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/umea-university-s
+ cholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:slu-scholarship-sweden-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Admission deadline: SLU Scholarship (Swedish University of Agricult
+ ural Sciences)
+DESCRIPTION:This university application comes before the scholarship. Confi
+ rm the exact time and timezone on the official page.\nhttps://bioassembly.
+ github.io/scholarhub/scholarships/slu-scholarship-sweden/
+URL:https://bioassembly.github.io/scholarhub/scholarships/slu-scholarship-s
+ weden/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mmeg-education-grant-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: MMEG Education Grants (US and Canada) (Margaret McNamara 
+ Education Grants)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/mmeg-education-grant/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mmeg-education-gr
+ ant/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aubg-distinguished-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: AUBG Distinguished Scholarship (American University in Bu
+ lgaria)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/aubg-distinguished-schol
+ arship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/aubg-distinguishe
+ d-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:macalester-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Macalester College International Financial Aid (Macaleste
+ r College) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/macalester-college-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/macalester-colleg
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oberlin-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Oberlin College International Financial Aid (Oberlin Coll
+ ege and Conservatory) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/oberlin-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/oberlin-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:grinnell-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Grinnell College International Financial Aid (Grinnell Co
+ llege) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/grinnell-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/grinnell-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smith-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Smith College International Financial Aid (Smith College)
+  · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/smith-college-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/smith-college-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mount-holyoke-college-financial-aid-deadline-regular-decision@scholarhu
+ b
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Mount Holyoke College International Financial Aid (Mount 
+ Holyoke College) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/mount-holyoke-college-fi
+ nancial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mount-holyoke-col
+ lege-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bryn-mawr-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Bryn Mawr College International Financial Aid (Bryn Mawr 
+ College) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/bryn-mawr-college-financ
+ ial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bryn-mawr-college
+ -financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carleton-college-financial-aid-deadline-winter-early-decision-and-regul
+ ar-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Carleton College International Financial Aid (Carleton Co
+ llege) · Winter Early Decision and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/carleton-college-financi
+ al-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/carleton-college-
+ financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:colgate-university-financial-aid-deadline-early-decision-ii-and-regular
+ -decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Colgate University International Financial Aid (Colgate U
+ niversity) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/colgate-university-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/colgate-universit
+ y-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kenyon-college-financial-aid-deadline-early-decision-2-and-regular-deci
+ sion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Kenyon College International Financial Aid (Kenyon Colleg
+ e) · Early Decision 2 and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/kenyon-college-financial
+ -aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/kenyon-college-fi
+ nancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:franklin-marshall-college-financial-aid-deadline-early-decision-ii-and-
+ regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Franklin & Marshall College International Aid (Franklin &
+  Marshall College) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/franklin-marshall-colleg
+ e-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/franklin-marshall
+ -college-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:denison-university-financial-aid-deadline-early-decision-2-and-regular-
+ decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Denison University International Financial Aid (Denison U
+ niversity) · Early Decision 2 and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/denison-university-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/denison-universit
+ y-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reed-college-financial-aid-deadline-early-decision-ii-and-regular-decis
+ ion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Reed College International Financial Aid (Reed College) 
+ · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/reed-college-financial-a
+ id/
+URL:https://bioassembly.github.io/scholarhub/scholarships/reed-college-fina
+ ncial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:whitman-college-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Whitman College International Financial Aid (Whitman Coll
+ ege) · Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/whitman-college-financia
+ l-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/whitman-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:union-college-financial-aid-deadline-early-decision-ii-and-regular-deci
+ sion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Union College International Financial Aid (Union College\
+ , New York) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/union-college-financial-
+ aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/union-college-fin
+ ancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lafayette-college-financial-aid-deadline-early-decision-ii-and-regular-
+ decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Lafayette College International Financial Aid (Lafayette 
+ College) · Early Decision II and Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/lafayette-college-financ
+ ial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/lafayette-college
+ -financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-nanyang-scholarship-deadline-vietnam-indonesia-thailand-philippines
+ -uec-and-most-others@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: Nanyang Global Scholarship (NTU) (Nanyang Technological U
+ niversity) · Vietnam\, Indonesia\, Thailand\, Philippines\, UEC and most 
+ others
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ntu-nanyang-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ntu-nanyang-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tampere-university-scholarship-deadline-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Deadline: Tampere University Scholarship (Tampere University) · Ba
+ chelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/tampere-university-schol
+ arship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/tampere-universit
+ y-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aalto-university-scholarship-deadline-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Aalto University Excellence Scholarship (Aalto University
+ ) · Bachelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/aalto-university-scholar
+ ship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/aalto-university-
+ scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:reach-oxford-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Deadline: Reach Oxford Scholarship (University of Oxford)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/reach-oxford-scholarship
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/reach-oxford-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bocconi-international-merit-awards-admission-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Admission deadline: Bocconi Merit Awards and Bocconi4Access Waivers
+  (Bocconi University) · Bachelor's
+DESCRIPTION:Bachelor's Winter session admission\; you must be admitted and 
+ enrolled before filing the waiver form. This university application comes 
+ before the scholarship. Confirm the exact time and timezone on the officia
+ l page.\nhttps://bioassembly.github.io/scholarhub/scholarships/bocconi-int
+ ernational-merit-awards/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bocconi-internati
+ onal-merit-awards/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:york-presidents-international-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Deadline: President's International Scholarship of Excellence (York
+  University)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/york-presidents-internat
+ ional-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/york-presidents-i
+ nternational-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boren-awards-deadline-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Deadline: Boren Scholarships and Fellowships (National Security Edu
+ cation Program) · Bachelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/boren-awards/
+URL:https://bioassembly.github.io/scholarhub/scholarships/boren-awards/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-global-undergraduate-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Check for new dates: UCL Global Undergraduate Scholarship (UCL)
+DESCRIPTION:Deadline expected around Apr 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/ucl-global-undergraduate-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucl-global-underg
+ raduate-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heydar-aliyev-grant-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Check for new dates: Heydar Aliyev International Education Grant (G
+ overnment of Azerbaijan)
+DESCRIPTION:Deadline expected around Apr 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/heydar-aliyev-grant/
+URL:https://bioassembly.github.io/scholarhub/scholarships/heydar-aliyev-gra
+ nt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uts-vice-chancellors-international-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Check for new dates: UTS Vice-Chancellor's International Scholarshi
+ ps (University of Technology Sydney)
+DESCRIPTION:Deadline expected around Apr 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/uts-vice-chancellors-international-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/uts-vice-chancell
+ ors-international-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanns-seidel-foundation-germany-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Hanns Seidel Foundation Scholarship (Hanns-Seidel-Stiftun
+ g)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foundation-
+ germany/
+URL:https://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foun
+ dation-germany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lideres-estudar-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Check for new dates: Líderes Estudar Scholarship (Fundação Estud
+ ar\, Brazil)
+DESCRIPTION:Deadline expected around Apr 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/lideres-estudar/
+URL:https://bioassembly.github.io/scholarhub/scholarships/lideres-estudar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dartmouth-financial-aid-deadline-regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Dartmouth Need-Based Aid (Dartmouth College) · Regular D
+ ecision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/dartmouth-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/dartmouth-financi
+ al-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oregon-icsp-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: International Cultural Service Program (ICSP) (University
+  of Oregon)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/oregon-icsp-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/oregon-icsp-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-awards-scholarships-check-most-countries@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: Australia Awards Scholarships (Australian Government
+  (DFAT)) · Most countries
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/australia-awards-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/australia-awards-
+ scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stipendium-hungaricum-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Stipendium Hungaricum (Hungarian Government)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/stipendium-hungaricum/
+URL:https://bioassembly.github.io/scholarhub/scholarships/stipendium-hungar
+ icum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latvian-state-scholarships-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Opens: Latvian State Scholarship (Latvian Government (VIAA))
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/latvian-state-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/latvian-state-sch
+ olarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline-mongolia@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (China Scholarship C
+ ouncil) · Mongolia
+DESCRIPTION:Each embassy sets its own closing date. Confirm the exact time 
+ and timezone on the official page.\nhttps://bioassembly.github.io/scholarh
+ ub/scholarships/chinese-government-scholarship-csc/
+URL:https://bioassembly.github.io/scholarhub/scholarships/chinese-governmen
+ t-scholarship-csc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shanghai-government-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: Shanghai Government Scholarship (Shanghai Municipal 
+ Government)
+DESCRIPTION:Each university sets its own last day\, mostly between February
+  and April. Opening expected around Feb 2027\, the usual time. Not announc
+ ed as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/scholarsh
+ ips/shanghai-government-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/shanghai-governme
+ nt-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iccr-scholarships-india-check-next-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: ICCR Scholarships (Government of India (ICCR)) · Ne
+ xt round (expected)
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/iccr-scholarships-india/
+URL:https://bioassembly.github.io/scholarhub/scholarships/iccr-scholarships
+ -india/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lund-university-global-scholarship-check-2027-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: Lund University Global Scholarship (Lund University)
+  · 2027 round (expected)
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/lund-university-global-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/lund-university-g
+ lobal-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:slu-scholarship-sweden-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: SLU Scholarship (Swedish University of Agricultural 
+ Sciences)
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/slu-scholarship-sweden/
+URL:https://bioassembly.github.io/scholarhub/scholarships/slu-scholarship-s
+ weden/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucd-global-excellence-scholarship-deadline-north-america-bachelor-s@sch
+ olarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: UCD Global Excellence Scholarship (University College Dub
+ lin) · North America\, Bachelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ucd-global-excellence-sc
+ holarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucd-global-excell
+ ence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:huron-international-scholarships-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Huron International Scholarships (Huron University\, Lond
+ on (Ontario))
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/huron-international-scho
+ larships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/huron-internation
+ al-scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:romanian-government-mfa-scholarships-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: Romanian Government MFA Scholarships (Romanian Minis
+ try of Foreign Affairs)
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/romanian-government-mfa-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/romanian-governme
+ nt-mfa-scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:indonesia-knb-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Check if open: KNB Scholarship (Kemitraan Negara Berkembang) (Gover
+ nment of Indonesia)
+DESCRIPTION:Opening expected around Feb 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/indonesia-knb-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/indonesia-knb-sch
+ olarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polyu-entry-scholarships-deadline-main-round@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Deadline: PolyU Entry Scholarships for Non-Local Students (The Hong
+  Kong Polytechnic University) · Main round
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/polyu-entry-scholarships
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/polyu-entry-schol
+ arships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polyu-entry-scholarships-check-late-applications@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Check if open: PolyU Entry Scholarships for Non-Local Students (The
+  Hong Kong Polytechnic University) · Late applications
+DESCRIPTION:Opening expected around Feb 12\, 2027\, based on the last cycle
+ . Not announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholar
+ hub/scholarships/polyu-entry-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/polyu-entry-schol
+ arships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline-indonesia@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (China Scholarship C
+ ouncil) · Indonesia
+DESCRIPTION:Each embassy sets its own closing date. Confirm the exact time 
+ and timezone on the official page.\nhttps://bioassembly.github.io/scholarh
+ ub/scholarships/chinese-government-scholarship-csc/
+URL:https://bioassembly.github.io/scholarhub/scholarships/chinese-governmen
+ t-scholarship-csc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-and-lee-financial-aid-deadline-aid-forms-regular-decision@sc
+ holarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Washington and Lee Financial Aid and Johnson Scholarship 
+ (Washington and Lee University) · Aid forms\, Regular Decision
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/washington-and-lee-finan
+ cial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/washington-and-le
+ e-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline-united-states@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (China Scholarship C
+ ouncil) · United States
+DESCRIPTION:Each embassy sets its own closing date. Confirm the exact time 
+ and timezone on the official page.\nhttps://bioassembly.github.io/scholarh
+ ub/scholarships/chinese-government-scholarship-csc/
+URL:https://bioassembly.github.io/scholarhub/scholarships/chinese-governmen
+ t-scholarship-csc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jasso-honors-scholarship-opens-bachelor-s-with-the-entrance-exam-eju-in
+ -june@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Opens: JASSO Honors Scholarship (Japan Student Services Organizatio
+ n) · Bachelor's: With the entrance exam EJU in June
+DESCRIPTION:If you already study in Japan\, your school proposes you and se
+ ts its own date. Applications open.\nhttps://bioassembly.github.io/scholar
+ hub/scholarships/jasso-honors-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/jasso-honors-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brunei-darussalam-government-scholarship-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Admission deadline: Brunei Darussalam Government Scholarship (BDGS)
+  (Government of Brunei Darussalam)
+DESCRIPTION:UTB applicants also apply on UTB's portal by this date. UBD has
+  its own portal\, due to open around the end of January 2027. This univers
+ ity application comes before the scholarship. Confirm the exact time and t
+ imezone on the official page.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/brunei-darussalam-government-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/brunei-darussalam
+ -government-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brunei-darussalam-government-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: Brunei Darussalam Government Scholarship (BDGS) (Governme
+ nt of Brunei Darussalam)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/brunei-darussalam-govern
+ ment-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/brunei-darussalam
+ -government-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nus-asean-undergraduate-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Deadline: NUS ASEAN Undergraduate Scholarship (National University 
+ of Singapore)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/nus-asean-undergraduate-
+ scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/nus-asean-undergr
+ aduate-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:turkiye-burslari-scholarships-deadline-2027-applications@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: Türkiye Scholarships (Türkiye Bursları) (Republic of T
+ ürkiye (YTB)) · 2027 applications
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/turkiye-burslari-scholar
+ ships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/turkiye-burslari-
+ scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwan-icdf-scholarship-admission@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Admission deadline: TaiwanICDF International Higher Education Schol
+ arship (TaiwanICDF)
+DESCRIPTION:In 2027: NTU's bachelor's 28 Jan\, NTHU's master's 25 Feb\, mos
+ t programmes 15 Mar. This university application comes before the scholars
+ hip. Confirm the exact time and timezone on the official page.\nhttps://bi
+ oassembly.github.io/scholarhub/scholarships/taiwan-icdf-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/taiwan-icdf-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gilman-scholarship-deadline-spring-round@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Deadline: Gilman Scholarship (US Department of State) · Spring rou
+ nd
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/gilman-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/gilman-scholarshi
+ p/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vliruos-icp-connect-belgium-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: VLIR-UOS ICP Connect Scholarships (VLIR-UOS\, Flanders)
+DESCRIPTION:Each programme sets its own deadline. The latest is 28 February
+  2027. Confirm the exact time and timezone on the official page.\nhttps://
+ bioassembly.github.io/scholarhub/scholarships/vliruos-icp-connect-belgium/
+URL:https://bioassembly.github.io/scholarhub/scholarships/vliruos-icp-conne
+ ct-belgium/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:slu-scholarship-sweden-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: SLU Scholarship (Swedish University of Agricultural Scien
+ ces)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/slu-scholarship-sweden/
+URL:https://bioassembly.github.io/scholarhub/scholarships/slu-scholarship-s
+ weden/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucd-global-excellence-scholarship-deadline-africa-middle-east-and-pakis
+ tan@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Deadline: UCD Global Excellence Scholarship (University College Dub
+ lin) · Africa\, Middle East and Pakistan
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ucd-global-excellence-sc
+ holarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucd-global-excell
+ ence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ewha-global-partnership-program-check-fall-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Check if open: Ewha Global Partnership Program (EGPP) (Ewha Womans 
+ University\, Seoul) · Fall (expected)
+DESCRIPTION:Opening expected around Mar 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/ewha-global-partnership-program/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ewha-global-partn
+ ership-program/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:manaaki-new-zealand-scholarships-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Opens: Manaaki New Zealand Scholarships (New Zealand Government)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/manaaki-new-zealand-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/manaaki-new-zeala
+ nd-scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kosciuszko-foundation-poland-grant-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Kosciuszko Foundation Grant for Poland (The Kosciuszko Fo
+ undation)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/kosciuszko-foundation-po
+ land-grant/
+URL:https://bioassembly.github.io/scholarhub/scholarships/kosciuszko-founda
+ tion-poland-grant/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline-finland@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (China Scholarship C
+ ouncil) · Finland
+DESCRIPTION:Each embassy sets its own closing date. Confirm the exact time 
+ and timezone on the official page.\nhttps://bioassembly.github.io/scholarh
+ ub/scholarships/chinese-government-scholarship-csc/
+URL:https://bioassembly.github.io/scholarhub/scholarships/chinese-governmen
+ t-scholarship-csc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uts-vice-chancellors-international-scholarship-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Opens: UTS Vice-Chancellor's International Scholarships (University
+  of Technology Sydney)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/uts-vice-chancellors-international-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/uts-vice-chancell
+ ors-international-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bocconi-international-merit-awards-check-bachelor-s-waiver-winter-sessi
+ on@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Check if open: Bocconi Merit Awards and Bocconi4Access Waivers (Boc
+ coni University) · Bachelor's waiver\, Winter session
+DESCRIPTION:Opening expected around Mar 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/bocconi-international-merit-awards/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bocconi-internati
+ onal-merit-awards/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:padua-international-excellence-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Padua International Excellence Scholarship (University of
+  Padua)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/padua-international-exce
+ llence/
+URL:https://bioassembly.github.io/scholarhub/scholarships/padua-internation
+ al-excellence/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pec-g-brazil-check-next-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Check if open: PEC-G: a Bachelor's in Brazil without Tuition (Gover
+ nment of Brazil) · Next round (expected)
+DESCRIPTION:Opening expected around Mar 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/pec-g-brazil/
+URL:https://bioassembly.github.io/scholarhub/scholarships/pec-g-brazil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:croatia-bilateral-scholarships-check-next-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Check if open: Croatian Government Scholarships (Government of Croa
+ tia) · Next round (expected)
+DESCRIPTION:Opening expected around Mar 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/croatia-bilateral-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/croatia-bilateral
+ -scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sutd-asean-undergraduate-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: SUTD ASEAN Undergraduate Scholarship (Singapore Universit
+ y of Technology and Design)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/sutd-asean-undergraduate
+ -scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/sutd-asean-underg
+ raduate-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sutd-rainmaker-international-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: SUTD Rainmaker (International) Scholarship (Singapore Uni
+ versity of Technology and Design)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/sutd-rainmaker-internati
+ onal-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/sutd-rainmaker-in
+ ternational-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:umea-university-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: Umeå University Scholarship (Umeå University)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/umea-university-scholars
+ hip/
+URL:https://bioassembly.github.io/scholarhub/scholarships/umea-university-s
+ cholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jasso-honors-scholarship-deadline-bachelor-s-with-the-entrance-exam-eju
+ -in-june@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Deadline: JASSO Honors Scholarship (Japan Student Services Organiza
+ tion) · Bachelor's: With the entrance exam EJU in June
+DESCRIPTION:If you already study in Japan\, your school proposes you and se
+ ts its own date. Confirm the exact time and timezone on the official page.
+ \nhttps://bioassembly.github.io/scholarhub/scholarships/jasso-honors-schol
+ arship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/jasso-honors-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:danish-government-scholarships-deadline-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Danish Government Scholarships (non-EU/EEA) (Danish unive
+ rsities) · Bachelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/danish-government-schola
+ rships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/danish-government
+ -scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isu-bocconi-scholarship-opens-bachelor-s-winter-session@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Opens: ISU Bocconi Scholarship (Bocconi University\, Milan) · Bach
+ elor's\, Winter Session
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/isu-bocconi-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/isu-bocconi-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwan-icdf-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: TaiwanICDF International Higher Education Scholarship (Ta
+ iwanICDF)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/taiwan-icdf-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/taiwan-icdf-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ntu-nanyang-scholarship-deadline-ib-uk-a-level-ap-hkdse-stpm-india-std-
+ 12-gaokao@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Nanyang Global Scholarship (NTU) (Nanyang Technological U
+ niversity) · IB\, UK A-Level\, AP\, HKDSE\, STPM\, India Std 12\, Gaokao
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ntu-nanyang-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ntu-nanyang-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-think-big-scholarships-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: University of Bristol Think Big Scholarships (University 
+ of Bristol)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/bristol-think-big-schola
+ rships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bristol-think-big
+ -scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:manaaki-new-zealand-scholarships-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Manaaki New Zealand Scholarships (New Zealand Government)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/manaaki-new-zealand-scho
+ larships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/manaaki-new-zeala
+ nd-scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucd-global-excellence-scholarship-deadline-south-asia-bachelor-s@schola
+ rhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: UCD Global Excellence Scholarship (University College Dub
+ lin) · South Asia\, Bachelor's
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ucd-global-excellence-sc
+ holarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucd-global-excell
+ ence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucd-global-excellence-scholarship-deadline-all-other-regions@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: UCD Global Excellence Scholarship (University College Dub
+ lin) · All other regions
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/ucd-global-excellence-sc
+ holarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ucd-global-excell
+ ence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-japanese-government-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Check if open: MEXT Japanese Government Scholarship (Government of 
+ Japan (MEXT))
+DESCRIPTION:Each embassy sets its own deadline. Opening expected around Apr
+  2027\, the usual time. Not announced as of Jan 2\, 2027.\nhttps://bioasse
+ mbly.github.io/scholarhub/scholarships/mext-japanese-government-scholarshi
+ p/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mext-japanese-gov
+ ernment-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:latvian-state-scholarships-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Latvian State Scholarship (Latvian Government (VIAA))
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/latvian-state-scholarshi
+ ps/
+URL:https://bioassembly.github.io/scholarhub/scholarships/latvian-state-sch
+ olarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sciences-po-emile-boutmy-deadline-bachelor-s-french-schools-parcoursup@
+ scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Émile Boutmy Scholarship (Sciences Po) · Bachelor's\, F
+ rench schools (Parcoursup)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/sciences-po-emile-boutmy
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/sciences-po-emile
+ -boutmy/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trinity-global-excellence-scholarship-deadline-north-central-and-south-
+ america@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Trinity Global Excellence Scholarship (Trinity College Du
+ blin) · North\, Central and South America
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/trinity-global-excellenc
+ e-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/trinity-global-ex
+ cellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tum-international-students-scholarship-check-summer-semester@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Check if open: TUM Scholarship for International Students (Technica
+ l University of Munich) · Summer semester
+DESCRIPTION:Opening expected around Apr 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/tum-international-students-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/tum-international
+ -students-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ashesi-university-scholarships-check-round-1@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Check for new dates: Ashesi University Scholarships (Ashesi Univers
+ ity\, Berekuso) · Round 1
+DESCRIPTION:Deadline expected around Jun 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/ashesi-university-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ashesi-university
+ -scholarships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bocconi-international-merit-awards-deadline-bachelor-s-waiver-winter-se
+ ssion@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Bocconi Merit Awards and Bocconi4Access Waivers (Bocconi 
+ University) · Bachelor's waiver\, Winter session
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/bocconi-international-me
+ rit-awards/
+URL:https://bioassembly.github.io/scholarhub/scholarships/bocconi-internati
+ onal-merit-awards/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isu-bocconi-scholarship-deadline-bachelor-s-winter-session@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: ISU Bocconi Scholarship (Bocconi University\, Milan) · B
+ achelor's\, Winter Session
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/isu-bocconi-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/isu-bocconi-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:udem-exemption-scholarship-deadline-fall-session@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: UdeM Exemption Scholarship (Université de Montréal) · 
+ Fall session
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/udem-exemption-scholarsh
+ ip/
+URL:https://bioassembly.github.io/scholarhub/scholarships/udem-exemption-sc
+ holarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trinity-global-excellence-scholarship-deadline-africa@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: Trinity Global Excellence Scholarship (Trinity College Du
+ blin) · Africa
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/trinity-global-excellenc
+ e-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/trinity-global-ex
+ cellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onsi-sawiris-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Check for new dates: Onsi Sawiris Scholarship (Orascom Construction
+ \, Egypt)
+DESCRIPTION:Deadline expected around Jul 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/onsi-sawiris-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/onsi-sawiris-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polyu-entry-scholarships-deadline-late-applications@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Deadline: PolyU Entry Scholarships for Non-Local Students (The Hong
+  Kong Polytechnic University) · Late applications
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/polyu-entry-scholarships
+ /
+URL:https://bioassembly.github.io/scholarhub/scholarships/polyu-entry-schol
+ arships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanns-seidel-foundation-germany-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Opens: Hanns Seidel Foundation Scholarship (Hanns-Seidel-Stiftung)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/hanns-seidel-foundation-germany/
+URL:https://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foun
+ dation-germany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tum-international-students-scholarship-deadline-summer-semester@scholar
+ hub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: TUM Scholarship for International Students (Technical Uni
+ versity of Munich) · Summer semester
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/tum-international-studen
+ ts-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/tum-international
+ -students-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:earth-university-scholarship-deadline-in-spanish@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: EARTH University Scholarships (EARTH University\, Guácim
+ o) · In Spanish
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/earth-university-scholar
+ ship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/earth-university-
+ scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-international-excellence-scholarship-deadline-start-in-trimeste
+ r-b@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Vice-Chancellor's International Excellence Scholarship (U
+ niversity of Waikato) · Start in trimester B
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/waikato-international-ex
+ cellence-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/waikato-internati
+ onal-excellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:polimi-dsu-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Check if open: PoliMi DSU Scholarship (Politecnico di Milano)
+DESCRIPTION:Opening expected around Jun 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/polimi-dsu-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/polimi-dsu-schola
+ rship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:er-go-scholarship-emilia-romagna-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Check if open: ER.GO Scholarship (Region of Emilia-Romagna\, Bologn
+ a) · Next call (expected)
+DESCRIPTION:Opening expected around Jun 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/er-go-scholarship-emilia-romagna/
+URL:https://bioassembly.github.io/scholarhub/scholarships/er-go-scholarship
+ -emilia-romagna/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:disco-lazio-scholarship-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Check if open: DiSCo Lazio Scholarship (Region of Lazio\, Rome) · 
+ Next call (expected)
+DESCRIPTION:Opening expected around Jun 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/disco-lazio-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/disco-lazio-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:khazanah-global-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Check if open: Khazanah Global Scholarship (Yayasan Khazanah\, Mala
+ ysia)
+DESCRIPTION:Opening expected around Jun 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/khazanah-global-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/khazanah-global-s
+ cholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trinity-global-excellence-scholarship-deadline-all-other-regions@schola
+ rhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Deadline: Trinity Global Excellence Scholarship (Trinity College Du
+ blin) · All other regions
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/trinity-global-excellenc
+ e-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/trinity-global-ex
+ cellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aua-international-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: AUA International Scholarship (American University of Arm
+ enia)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/aua-international-schola
+ rship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/aua-international
+ -scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lester-b-pearson-toronto-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: Lester B. Pearson International Scholarship (Univers
+ ity of Toronto)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/lester-b-pearson-toronto/
+URL:https://bioassembly.github.io/scholarhub/scholarships/lester-b-pearson-
+ toronto/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edisu-piemonte-scholarship-check-bachelor-s-and-master-s-next-call-expe
+ cted@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: EDISU Piemonte Scholarship (Region of Piedmont\, Tur
+ in) · Bachelor's and Master's: Next call (expected)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/edisu-piemonte-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/edisu-piemonte-sc
+ holarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dsu-toscana-scholarship-check-bachelor-s-and-master-s-next-call-expecte
+ d@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: DSU Toscana Scholarship (Region of Tuscany\, Florenc
+ e) · Bachelor's and Master's: Next call (expected)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/dsu-toscana-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/dsu-toscana-schol
+ arship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adisurc-campania-scholarship-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: ADISURC Campania Scholarship (Region of Campania\, N
+ aples) · Next call (expected)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/adisurc-campania-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/adisurc-campania-
+ scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adisu-umbria-scholarship-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: ADiSU Umbria Scholarship (Region of Umbria\, Perugia
+ ) · Next call (expected)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/adisu-umbria-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/adisu-umbria-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:erdis-marche-scholarship-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Check if open: ERDIS Marche Scholarship (Region of Marche\, Ancona)
+  · Next call (expected)
+DESCRIPTION:Opening expected around Jul 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/erdis-marche-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/erdis-marche-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ares-scholarships-belgium-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Check for new dates: ARES International Training Scholarships (ARES
+ \, Wallonia-Brussels Federation)
+DESCRIPTION:Deadline expected around Sep 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/ares-scholarships-belgium/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ares-scholarships
+ -belgium/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mitacs-globalink-research-internship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Check for new dates: Mitacs Globalink Research Internship (Mitacs)
+DESCRIPTION:Deadline expected around Sep 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/mitacs-globalink-research-internship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/mitacs-globalink-
+ research-internship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:veneto-regional-scholarship-check-next-call-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Check for new dates: Veneto Regional Scholarship (Region of Veneto\
+ , Padua and Venice) · Next call (expected)
+DESCRIPTION:Deadline expected around Sep 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/veneto-regional-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/veneto-regional-s
+ cholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jasso-honors-scholarship-opens-bachelor-s-with-the-entrance-exam-eju-in
+ -november@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Opens: JASSO Honors Scholarship (Japan Student Services Organizatio
+ n) · Bachelor's: With the entrance exam EJU in November
+DESCRIPTION:If you already study in Japan\, your school proposes you and se
+ ts its own date. Applications open.\nhttps://bioassembly.github.io/scholar
+ hub/scholarships/jasso-honors-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/jasso-honors-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trinity-global-excellence-scholarship-deadline-south-east-asia-and-ocea
+ nia@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Deadline: Trinity Global Excellence Scholarship (Trinity College Du
+ blin) · South East Asia and Oceania
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/trinity-global-excellenc
+ e-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/trinity-global-ex
+ cellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:konrad-adenauer-foundation-international-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Deadline: Konrad Adenauer Foundation Scholarship (Konrad-Adenauer-S
+ tiftung)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/konrad-adenauer-foundati
+ on-international/
+URL:https://bioassembly.github.io/scholarhub/scholarships/konrad-adenauer-f
+ oundation-international/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanns-seidel-foundation-germany-deadline--2@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Deadline: Hanns Seidel Foundation Scholarship (Hanns-Seidel-Stiftun
+ g)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foundation-
+ germany/
+URL:https://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foun
+ dation-germany/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:harvard-college-need-based-aid-check-restrictive-early-action-regular-d
+ ecision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Check if open: Harvard International Undergraduate Aid (Harvard Uni
+ versity) · Restrictive Early Action\; Regular Decision
+DESCRIPTION:Opening expected around Aug 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/harvard-college-need-based-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/harvard-college-n
+ eed-based-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:princeton-undergraduate-financial-aid-check-single-choice-early-action-
+ regular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Check if open: Princeton International Undergraduate Aid (Princeton
+  University) · Single-Choice Early Action\; Regular Decision
+DESCRIPTION:Opening expected around Aug 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/princeton-undergraduate-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/princeton-undergr
+ aduate-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:usc-merit-scholarships-check-next-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Check if open: USC Merit Scholarships (University of Southern Calif
+ ornia) · Next round (expected)
+DESCRIPTION:Opening expected around Aug 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/usc-merit-scholarships/
+URL:https://bioassembly.github.io/scholarhub/scholarships/usc-merit-scholar
+ ships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jasso-honors-scholarship-deadline-bachelor-s-with-the-entrance-exam-eju
+ -in-november@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Deadline: JASSO Honors Scholarship (Japan Student Services Organiza
+ tion) · Bachelor's: With the entrance exam EJU in November
+DESCRIPTION:If you already study in Japan\, your school proposes you and se
+ ts its own date. Confirm the exact time and timezone on the official page.
+ \nhttps://bioassembly.github.io/scholarhub/scholarships/jasso-honors-schol
+ arship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/jasso-honors-scho
+ larship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robertson-scholars-opens@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Opens: Robertson Scholars Leadership Program (Duke University and U
+ niversity of North Carolina at Chapel Hill)
+DESCRIPTION:Applications open.\nhttps://bioassembly.github.io/scholarhub/sc
+ holarships/robertson-scholars/
+URL:https://bioassembly.github.io/scholarhub/scholarships/robertson-scholar
+ s/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hku-entrance-scholarships-deadline-rolling-review@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Deadline: HKU Entrance Scholarships for International Students (The
+  University of Hong Kong) · Rolling review
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/hku-entrance-scholarship
+ s/
+URL:https://bioassembly.github.io/scholarhub/scholarships/hku-entrance-scho
+ larships/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-international-excellence-scholarship-deadline-start-in-trimeste
+ r-c@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Deadline: Vice-Chancellor's International Excellence Scholarship (U
+ niversity of Waikato) · Start in trimester C
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/waikato-international-ex
+ cellence-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/waikato-internati
+ onal-excellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:global-korea-scholarship-gks-check-bachelor-s@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Check if open: Global Korea Scholarship (GKS) (National Institute f
+ or International Education\, Korea) · Bachelor's
+DESCRIPTION:Opening expected around Sep 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/global-korea-scholarship-gks/
+URL:https://bioassembly.github.io/scholarhub/scholarships/global-korea-scho
+ larship-gks/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:udem-exemption-scholarship-deadline-winter-session@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Deadline: UdeM Exemption Scholarship (Université de Montréal) · 
+ Winter session
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/udem-exemption-scholarsh
+ ip/
+URL:https://bioassembly.github.io/scholarhub/scholarships/udem-exemption-sc
+ holarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:berea-college-full-funding-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: Berea College Full Funding (Berea College)
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/berea-college-full-funding/
+URL:https://bioassembly.github.io/scholarhub/scholarships/berea-college-ful
+ l-funding/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emory-woodruff-scholars-check-early-decision-i-early-decision-ii-and-re
+ gular-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: Emory University Scholar Programs (Woodruff) (
+ Emory University) · Early Decision I\; Early Decision II and Regular Deci
+ sion
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/emory-woodruff-scholars/
+URL:https://bioassembly.github.io/scholarhub/scholarships/emory-woodruff-sc
+ holars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vassar-college-financial-aid-check-early-decision-i@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: Vassar College International Financial Aid (Va
+ ssar College) · Early Decision I
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/vassar-college-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/vassar-college-fi
+ nancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barnard-college-financial-aid-check-early-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: Barnard College International Financial Aid (B
+ arnard College) · Early Decision
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/barnard-college-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/barnard-college-f
+ inancial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:richmond-university-financial-aid-check-early-decision-i-and-early-acti
+ on@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: University of Richmond International Aid (Univ
+ ersity of Richmond) · Early Decision I and Early Action
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/richmond-university-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/richmond-universi
+ ty-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-undergraduate-financial-aid-check-early-decision@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Check for new dates: Columbia International Undergraduate Aid (Colu
+ mbia University) · Early Decision
+DESCRIPTION:Deadline expected around Nov 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/columbia-undergraduate-financial-aid/
+URL:https://bioassembly.github.io/scholarhub/scholarships/columbia-undergra
+ duate-financial-aid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ens-international-selection-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Check if open: ENS International Selection (École normale supérie
+ ure - PSL\, Paris)
+DESCRIPTION:Opening expected around Oct 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/ens-international-selection/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ens-international
+ -selection/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estonian-national-scholarship-check-2027-28-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Check if open: Estonian National Scholarship (Education and Youth B
+ oard of Estonia (Harno)) · 2027/28 (expected)
+DESCRIPTION:Opening expected around Oct 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/estonian-national-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/estonian-national
+ -scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-yoneyama-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Check if open: Rotary Yoneyama Scholarship (from abroad) (Rotary Yo
+ neyama Memorial Foundation)
+DESCRIPTION:Opening expected around Oct 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/rotary-yoneyama-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/rotary-yoneyama-s
+ cholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ubc-international-leader-of-tomorrow-check-usual-mid-november-deadline@
+ scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Check if open: UBC International Scholars Program (University of Br
+ itish Columbia) · Usual mid-November deadline
+DESCRIPTION:Opening expected around Oct 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/ubc-international-leader-of-tomorrow/
+URL:https://bioassembly.github.io/scholarhub/scholarships/ubc-international
+ -leader-of-tomorrow/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vanderbilt-cornelius-scholarship-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Check for new dates: Cornelius Vanderbilt Scholarship (Vanderbilt U
+ niversity)
+DESCRIPTION:Deadline expected around Dec 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/vanderbilt-cornelius-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/vanderbilt-cornel
+ ius-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boston-university-presidential-check@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Check for new dates: Presidential Scholarship (Boston University)
+DESCRIPTION:Deadline expected around Dec 2027\, based on the last cycle. No
+ t announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/
+ scholarships/boston-university-presidential/
+URL:https://bioassembly.github.io/scholarhub/scholarships/boston-university
+ -presidential/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:waikato-international-excellence-scholarship-deadline-start-in-trimeste
+ r-h-or-x@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Deadline: Vice-Chancellor's International Excellence Scholarship (U
+ niversity of Waikato) · Start in trimester H or X
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/waikato-international-ex
+ cellence-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/waikato-internati
+ onal-excellence-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kyoto-iup-scholarship-check-next-round-expected@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Check if open: Kyoto iUP Scholarship (Kyoto University) · Next rou
+ nd (expected)
+DESCRIPTION:Opening expected around Nov 2027\, based on the last cycle. Not
+  announced as of Jan 2\, 2027.\nhttps://bioassembly.github.io/scholarhub/s
+ cholarships/kyoto-iup-scholarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/kyoto-iup-scholar
+ ship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:robertson-scholars-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Deadline: Robertson Scholars Leadership Program (Duke University an
+ d University of North Carolina at Chapel Hill)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/robertson-scholars/
+URL:https://bioassembly.github.io/scholarhub/scholarships/robertson-scholar
+ s/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandic-government-scholarship-deadline@scholarhub
+DTSTAMP:20270102T105953Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Icelandic Government Scholarships (Árni Magnússon Insti
+ tute)
+DESCRIPTION:Confirm the exact time and timezone on the official page.\nhttp
+ s://bioassembly.github.io/scholarhub/scholarships/icelandic-government-sch
+ olarship/
+URL:https://bioassembly.github.io/scholarhub/scholarships/icelandic-governm
+ ent-scholarship/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

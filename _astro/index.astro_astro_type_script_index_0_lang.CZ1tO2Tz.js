@@ -1,0 +1,1 @@
+import{n as e}from"./rankings.DPkGqt0z.js";e();

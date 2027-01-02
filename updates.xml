@@ -1,0 +1,710 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://bioassembly.github.io/scholarhub/updates/</id>
+  <title>ScholarHub: what changed</title>
+  <subtitle>New scholarships, moved deadlines and new amounts, found on the official pages</subtitle>
+  <link rel="alternate" href="https://bioassembly.github.io/scholarhub/updates/"/>
+  <link rel="self" type="application/atom+xml" href="https://bioassembly.github.io/scholarhub/updates.xml"/>
+  <updated>2026-12-25T00:00:00Z</updated>
+  <author><name>ScholarHub</name></author>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-nyu-vilcek-biomedical-phd</id>
+    <title>NYU Vilcek PhD Funding in Biomedical Sciences: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/nyu-vilcek-biomedical-phd/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. New York University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-leeds-international-excellence</id>
+    <title>Leeds Masters International Excellence Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/leeds-international-excellence/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. University of Leeds.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-tum-international-students-scholarship</id>
+    <title>TUM Scholarship for International Students: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/tum-international-students-scholarship/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. Technical University of Munich.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-icipe-arppis-phd</id>
+    <title>icipe PhD Scholarships (ARPPIS): Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/icipe-arppis-phd/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. icipe, Nairobi.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-zamorano-scholarships</id>
+    <title>Zamorano Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/zamorano-scholarships/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. Zamorano University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-washington-computer-science-phd</id>
+    <title>Allen School PhD Funding in Computer Science: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/washington-computer-science-phd/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. University of Washington, Seattle.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-wisconsin-biochemistry-phd</id>
+    <title>Wisconsin PhD Funding in Biochemistry (IPiB): Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/wisconsin-biochemistry-phd/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. University of Wisconsin–Madison.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-ucla-molecular-biology-phd</id>
+    <title>UCLA PhD Funding in Molecular Biology: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ucla-molecular-biology-phd/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. University of California, Los Angeles.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-25-usc-merit-scholarships</id>
+    <title>USC Merit Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/usc-merit-scholarships/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Added to the list. University of Southern California.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-northwestern-university-financial-aid</id>
+    <title>Northwestern University International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/northwestern-university-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Northwestern University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-vassar-college-financial-aid</id>
+    <title>Vassar College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/vassar-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Vassar College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-smith-college-financial-aid</id>
+    <title>Smith College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/smith-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Smith College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-mount-holyoke-college-financial-aid</id>
+    <title>Mount Holyoke College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/mount-holyoke-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Mount Holyoke College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-barnard-college-financial-aid</id>
+    <title>Barnard College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/barnard-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Barnard College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-davidson-college-financial-aid</id>
+    <title>Davidson College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/davidson-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Davidson College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-searca-graduate-scholarship</id>
+    <title>SEARCA Full Master's and PhD Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/searca-graduate-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. SEARCA.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-postech-graduate-assistantship</id>
+    <title>POSTECH Graduate Funding for International Students: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/postech-graduate-assistantship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. POSTECH.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-gist-graduate-scholarship</id>
+    <title>GIST Scholarship for International Graduate Students: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/gist-graduate-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Gwangju Institute of Science and Technology.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-bates-college-financial-aid</id>
+    <title>Bates College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/bates-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Bates College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-columbia-undergraduate-financial-aid</id>
+    <title>Columbia International Undergraduate Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/columbia-undergraduate-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Columbia University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-upenn-undergraduate-financial-aid</id>
+    <title>Penn International Undergraduate Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/upenn-undergraduate-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Pennsylvania.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-tufts-university-financial-aid</id>
+    <title>Tufts University International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/tufts-university-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Tufts University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-carleton-college-financial-aid</id>
+    <title>Carleton College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/carleton-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Carleton College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-colgate-university-financial-aid</id>
+    <title>Colgate University International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/colgate-university-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Colgate University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-harvey-mudd-college-financial-aid</id>
+    <title>Harvey Mudd College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/harvey-mudd-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Harvey Mudd College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-washu-financial-aid</id>
+    <title>WashU International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/washu-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Washington University in St. Louis.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-kenyon-college-financial-aid</id>
+    <title>Kenyon College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/kenyon-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Kenyon College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-denison-university-financial-aid</id>
+    <title>Denison University International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/denison-university-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Denison University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-reed-college-financial-aid</id>
+    <title>Reed College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/reed-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Reed College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-hamilton-college-financial-aid</id>
+    <title>Hamilton College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/hamilton-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Hamilton College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-skidmore-college-financial-aid</id>
+    <title>Skidmore College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/skidmore-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Skidmore College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-lafayette-college-financial-aid</id>
+    <title>Lafayette College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/lafayette-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Lafayette College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-ertegun-scholarship-oxford</id>
+    <title>Ertegun Graduate Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ertegun-scholarship-oxford/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Oxford.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-boren-awards</id>
+    <title>Boren Scholarships and Fellowships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/boren-awards/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. National Security Education Program.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-fulbright-us-student-program</id>
+    <title>Fulbright U.S. Student Program: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/fulbright-us-student-program/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. US Department of State.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-churchill-scholarship-cambridge</id>
+    <title>Churchill Scholarship: Added to the list; new dates, May to Nov 1, 2027.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/churchill-scholarship-cambridge/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list; new dates, May to Nov 1, 2027. University of Cambridge.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-friedrich-naumann-foundation-germany</id>
+    <title>Friedrich Naumann Foundation Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/friedrich-naumann-foundation-germany/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Friedrich-Naumann-Stiftung für die Freiheit.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-tampere-university-scholarship</id>
+    <title>Tampere University Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/tampere-university-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Tampere University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-gilman-scholarship</id>
+    <title>Gilman Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/gilman-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. US Department of State.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-friedrich-ebert-foundation-germany</id>
+    <title>Friedrich Ebert Foundation Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/friedrich-ebert-foundation-germany/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Friedrich-Ebert-Stiftung.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-rosa-luxemburg-foundation-germany</id>
+    <title>Rosa Luxemburg Foundation Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/rosa-luxemburg-foundation-germany/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Rosa-Luxemburg-Stiftung.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-richmond-university-financial-aid</id>
+    <title>University of Richmond International Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/richmond-university-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Richmond.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-whitman-college-financial-aid</id>
+    <title>Whitman College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/whitman-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Whitman College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-franklin-marshall-college-financial-aid</id>
+    <title>Franklin &amp; Marshall College International Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/franklin-marshall-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Franklin &amp; Marshall College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-soka-opportunity-plan</id>
+    <title>Soka Opportunity Plan: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/soka-opportunity-plan/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Soka University of America.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-caltech-undergraduate-financial-aid</id>
+    <title>Caltech International Undergraduate Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/caltech-undergraduate-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Caltech.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-claremont-mckenna-college-financial-aid</id>
+    <title>Claremont McKenna College Need-Based Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/claremont-mckenna-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Claremont McKenna College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-oberlin-college-financial-aid</id>
+    <title>Oberlin College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/oberlin-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Oberlin College and Conservatory.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-union-college-financial-aid</id>
+    <title>Union College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/union-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Union College, New York.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-babson-global-scholars</id>
+    <title>Babson Global Scholars Program: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/babson-global-scholars/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Babson College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-bryn-mawr-college-financial-aid</id>
+    <title>Bryn Mawr College International Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/bryn-mawr-college-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Bryn Mawr College.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-hanns-seidel-foundation-germany</id>
+    <title>Hanns Seidel Foundation Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/hanns-seidel-foundation-germany/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Hanns-Seidel-Stiftung.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-geneva-graduate-institute-financial-aid</id>
+    <title>Geneva Graduate Institute Financial Aid: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/geneva-graduate-institute-financial-aid/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Geneva Graduate Institute.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-lse-graduate-support-scheme</id>
+    <title>LSE Graduate Support Scheme: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/lse-graduate-support-scheme/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. London School of Economics (LSE).</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-ghent-doctoral-scholarships-global-south</id>
+    <title>Ghent Doctoral Scholarships for the Global South: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ghent-doctoral-scholarships-global-south/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Ghent University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-british-council-women-in-stem</id>
+    <title>British Council Women in STEM Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/british-council-women-in-stem/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. British Council.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-paris-cite-smarts-up-scholarship</id>
+    <title>SMARTS-UP Master's Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/paris-cite-smarts-up-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Université Paris Cité.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-malmo-university-scholarship</id>
+    <title>Malmö University Master's Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/malmo-university-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Malmö University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-asml-technology-scholarship</id>
+    <title>ASML Technology Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/asml-technology-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. ASML.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-fct-phd-studentships-portugal</id>
+    <title>FCT PhD Studentships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/fct-phd-studentships-portugal/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Fundação para a Ciência e a Tecnologia.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-icelandic-government-scholarship</id>
+    <title>Icelandic Government Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/icelandic-government-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Árni Magnússon Institute.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-kdi-school-global-policy-scholarship</id>
+    <title>Global Policy Scholarship for Young Leaders: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/kdi-school-global-policy-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. KDI School.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-tue-scholarship-for-excellence</id>
+    <title>TU/e Scholarship for Excellence: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/tue-scholarship-for-excellence/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Eindhoven University of Technology.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-ip-paris-phd-track-scholarship</id>
+    <title>IP Paris PhD Track Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ip-paris-phd-track-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Institut Polytechnique de Paris.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-slu-scholarship-sweden</id>
+    <title>SLU Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/slu-scholarship-sweden/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Swedish University of Agricultural Sciences.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-hec-paris-scholarships</id>
+    <title>HEC Paris Master's Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/hec-paris-scholarships/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. HEC Paris.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-jasso-honors-scholarship</id>
+    <title>JASSO Honors Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/jasso-honors-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Japan Student Services Organization.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-alberta-international-distinction-scholarship</id>
+    <title>President's International Distinction Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/alberta-international-distinction-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Alberta.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-exeter-excellence-scholarship</id>
+    <title>Exeter Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/exeter-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Exeter.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-st-andrews-st-leonards-scholarship</id>
+    <title>St Leonard's Masters Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/st-andrews-st-leonards-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of St Andrews.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-glasgow-global-excellence-scholarship</id>
+    <title>World Changers Global Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/glasgow-global-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Glasgow.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-sabanci-graduate-scholarships</id>
+    <title>Sabancı University Graduate Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/sabanci-graduate-scholarships/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Sabancı University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-bilkent-graduate-scholarships</id>
+    <title>Bilkent Graduate Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/bilkent-graduate-scholarships/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Bilkent University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-waikato-international-excellence-scholarship</id>
+    <title>Vice-Chancellor's International Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/waikato-international-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Waikato.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-adelaide-academic-excellence-scholarship</id>
+    <title>Adelaide Academic Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/adelaide-academic-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Adelaide University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-gerda-henkel-phd-scholarship</id>
+    <title>Gerda Henkel Foundation PhD Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/gerda-henkel-phd-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Gerda Henkel Stiftung.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-avicenna-international-scholarship</id>
+    <title>Avicenna International Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/avicenna-international-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Avicenna-Studienwerk.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-hkust-global-learners-scholarship</id>
+    <title>HKUST Global Learners Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/hkust-global-learners-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. HKUST, Hong Kong.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-glasgow-african-excellence-award</id>
+    <title>Glasgow African Excellence Award: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/glasgow-african-excellence-award/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Glasgow.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-eui-phd-scholarships-florence</id>
+    <title>EUI PhD Scholarships: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/eui-phd-scholarships-florence/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. European University Institute, Florence.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-perimeter-scholars-international</id>
+    <title>Perimeter Scholars International (PSI): Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/perimeter-scholars-international/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Perimeter Institute and University of Waterloo.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-osce-academy-bishkek-scholarship</id>
+    <title>OSCE Academy Master's Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/osce-academy-bishkek-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. OSCE Academy in Bishkek.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-duke-kunshan-full-scholarship</id>
+    <title>DKU Global Leaders Full Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/duke-kunshan-full-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Duke Kunshan University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-trinity-global-excellence-scholarship</id>
+    <title>Trinity Global Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/trinity-global-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Trinity College Dublin.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-sutd-rainmaker-international-scholarship</id>
+    <title>SUTD Rainmaker (International) Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/sutd-rainmaker-international-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Singapore University of Technology and Design.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-sutd-asean-undergraduate-scholarship</id>
+    <title>SUTD ASEAN Undergraduate Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/sutd-asean-undergraduate-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Singapore University of Technology and Design.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-ucd-global-excellence-scholarship</id>
+    <title>UCD Global Excellence Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ucd-global-excellence-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University College Dublin.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-kyoto-iup-scholarship</id>
+    <title>Kyoto iUP Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/kyoto-iup-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Kyoto University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-asian-university-for-women-scholarship</id>
+    <title>Asian University for Women Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/asian-university-for-women-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Asian University for Women (AUW).</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-estonian-national-scholarship</id>
+    <title>Estonian National Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/estonian-national-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Education and Youth Board of Estonia (Harno).</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-vienna-biocenter-phd-program</id>
+    <title>Vienna BioCenter PhD Program: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/vienna-biocenter-phd-program/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Vienna BioCenter (IMP, IMBA, GMI, Max Perutz Labs).</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-dkfz-international-phd-program</id>
+    <title>DKFZ International PhD Program: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/dkfz-international-phd-program/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. German Cancer Research Center (DKFZ), Heidelberg.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-rockefeller-university-phd-funding</id>
+    <title>Rockefeller University PhD Funding: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/rockefeller-university-phd-funding/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. The Rockefeller University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-tohoku-university-international-scholarship</id>
+    <title>Tohoku University International Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/tohoku-university-international-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. Tohoku University.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-kosciuszko-foundation-poland-grant</id>
+    <title>Kosciuszko Foundation Grant for Poland: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/kosciuszko-foundation-poland-grant/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. The Kosciuszko Foundation.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-asf-fellowships-nordic-countries</id>
+    <title>ASF Fellowships for the Nordic Countries: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/asf-fellowships-nordic-countries/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. American-Scandinavian Foundation.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-auc-african-graduate-fellowship</id>
+    <title>AUC African Graduate Fellowship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/auc-african-graduate-fellowship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. The American University in Cairo.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-aubg-distinguished-scholarship</id>
+    <title>AUBG Distinguished Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/aubg-distinguished-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. American University in Bulgaria.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-university-of-macau-phd-scholarship</id>
+    <title>UM PhD Scholarship: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/university-of-macau-phd-scholarship/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Macau.</summary>
+  </entry>
+  <entry>
+    <id>https://bioassembly.github.io/scholarhub/updates/#2026-12-24-ust-korea-graduate-support</id>
+    <title>UST Graduate Support: Added to the list.</title>
+    <link href="https://bioassembly.github.io/scholarhub/scholarships/ust-korea-graduate-support/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Added to the list. University of Science and Technology (UST).</summary>
+  </entry>
+</feed>

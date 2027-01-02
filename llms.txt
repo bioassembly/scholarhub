@@ -1,0 +1,136 @@
+# ScholarHub
+
+> A free, independent directory of 365 scholarships in 59 countries for international students: deadlines, funding, who can apply, and where.
+
+Every scholarship has a page of its own. It quotes the official page word for word on dates and money, with the day on which the sentence was last seen there. "Est." marks a date that is expected from earlier years and not announced yet. Dates can change, so please send people to the page of the scholarship, and from there to the official site.
+
+## Lists
+- [Bachelor's scholarships](https://bioassembly.github.io/scholarhub/degrees/bachelors/): 156 scholarships
+- [Master's scholarships](https://bioassembly.github.io/scholarhub/degrees/masters/): 211 scholarships
+- [PhD scholarships](https://bioassembly.github.io/scholarhub/degrees/phd/): 163 scholarships
+- [Fully funded scholarships](https://bioassembly.github.io/scholarhub/fully-funded/): 236 scholarships
+- [Fully funded Bachelor's scholarships](https://bioassembly.github.io/scholarhub/fully-funded/bachelors/): 100 scholarships
+- [Fully funded Master's scholarships](https://bioassembly.github.io/scholarhub/fully-funded/masters/): 115 scholarships
+- [Fully funded PhD scholarships](https://bioassembly.github.io/scholarhub/fully-funded/phd/): 117 scholarships
+- [Government scholarships](https://bioassembly.github.io/scholarhub/government-scholarships/): 78 scholarships
+- [Government scholarships for a Bachelor's](https://bioassembly.github.io/scholarhub/government-scholarships/bachelors/): 38 scholarships
+- [Government scholarships for a Master's](https://bioassembly.github.io/scholarhub/government-scholarships/masters/): 66 scholarships
+- [Government scholarships for a PhD](https://bioassembly.github.io/scholarhub/government-scholarships/phd/): 50 scholarships
+- [Scholarships without IELTS](https://bioassembly.github.io/scholarhub/without-ielts/): 33 scholarships
+- [Bachelor's scholarships without IELTS](https://bioassembly.github.io/scholarhub/without-ielts/bachelors/): 14 scholarships
+- [Master's scholarships without IELTS](https://bioassembly.github.io/scholarhub/without-ielts/masters/): 15 scholarships
+- [PhD scholarships without IELTS](https://bioassembly.github.io/scholarhub/without-ielts/phd/): 13 scholarships
+- [Scholarships without IELTS if you studied in English](https://bioassembly.github.io/scholarhub/without-ielts/taught-in-english/): 39 scholarships
+- [Scholarships with no application fee](https://bioassembly.github.io/scholarhub/no-application-fee/): 42 scholarships
+- [Bachelor's scholarships with no application fee](https://bioassembly.github.io/scholarhub/no-application-fee/bachelors/): 27 scholarships
+- [Master's scholarships with no application fee](https://bioassembly.github.io/scholarhub/no-application-fee/masters/): 15 scholarships
+- [PhD scholarships with no application fee](https://bioassembly.github.io/scholarhub/no-application-fee/phd/): 13 scholarships
+- [Scholarships with an application fee waiver](https://bioassembly.github.io/scholarhub/no-application-fee/fee-waivers/): 32 scholarships
+- [Scholarships with no age limit](https://bioassembly.github.io/scholarhub/no-age-limit/): 17 scholarships
+- [Bachelor's scholarships with no age limit](https://bioassembly.github.io/scholarhub/no-age-limit/bachelors/): 5 scholarships
+- [Master's scholarships with no age limit](https://bioassembly.github.io/scholarhub/no-age-limit/masters/): 12 scholarships
+- [PhD scholarships with no age limit](https://bioassembly.github.io/scholarhub/no-age-limit/phd/): 12 scholarships
+- [Scholarships for African students](https://bioassembly.github.io/scholarhub/from/africa/): 28 scholarships
+- [Scholarships for Asian students](https://bioassembly.github.io/scholarhub/from/asia/): 24 scholarships
+- [Scholarships for Latin American students](https://bioassembly.github.io/scholarhub/from/latin-america/): 16 scholarships
+- [Scholarships for students from the Middle East](https://bioassembly.github.io/scholarhub/from/middle-east/): 13 scholarships
+- [Scholarships for students from developing countries](https://bioassembly.github.io/scholarhub/from/developing-countries/): 41 scholarships
+- [Arts and humanities scholarships](https://bioassembly.github.io/scholarhub/subjects/arts/): 271 scholarships
+- [Business and economics scholarships](https://bioassembly.github.io/scholarhub/subjects/business/): 298 scholarships
+- [Computer science and AI scholarships](https://bioassembly.github.io/scholarhub/subjects/computing/): 316 scholarships
+- [Architecture and design scholarships](https://bioassembly.github.io/scholarhub/subjects/design/): 272 scholarships
+- [Education scholarships](https://bioassembly.github.io/scholarhub/subjects/education/): 259 scholarships
+- [Engineering scholarships](https://bioassembly.github.io/scholarhub/subjects/engineering/): 305 scholarships
+- [Environment and agriculture scholarships](https://bioassembly.github.io/scholarhub/subjects/environment/): 297 scholarships
+- [Medicine and health scholarships](https://bioassembly.github.io/scholarhub/subjects/health/): 285 scholarships
+- [Law scholarships](https://bioassembly.github.io/scholarhub/subjects/law/): 272 scholarships
+- [Natural science and maths scholarships](https://bioassembly.github.io/scholarhub/subjects/science/): 324 scholarships
+- [Politics and social science scholarships](https://bioassembly.github.io/scholarhub/subjects/social/): 291 scholarships
+- [Scholarships for women](https://bioassembly.github.io/scholarhub/for-women/): 12 scholarships
+- [US colleges that cover your full need](https://bioassembly.github.io/scholarhub/countries/united-states/full-need/): 47 colleges side by side
+
+## By country of study
+- [Scholarships in Armenia](https://bioassembly.github.io/scholarhub/countries/armenia/): 1 scholarship
+- [Scholarships in Australia](https://bioassembly.github.io/scholarhub/countries/australia/): 9 scholarships
+- [Scholarships in Austria](https://bioassembly.github.io/scholarhub/countries/austria/): 5 scholarships
+- [Scholarships in Azerbaijan](https://bioassembly.github.io/scholarhub/countries/azerbaijan/): 1 scholarship
+- [Scholarships in Bangladesh](https://bioassembly.github.io/scholarhub/countries/bangladesh/): 1 scholarship
+- [Scholarships in Belgium](https://bioassembly.github.io/scholarhub/countries/belgium/): 7 scholarships
+- [Scholarships in Brazil](https://bioassembly.github.io/scholarhub/countries/brazil/): 2 scholarships
+- [Scholarships in Brunei](https://bioassembly.github.io/scholarhub/countries/brunei/): 1 scholarship
+- [Scholarships in Bulgaria](https://bioassembly.github.io/scholarhub/countries/bulgaria/): 1 scholarship
+- [Scholarships in Canada](https://bioassembly.github.io/scholarhub/countries/canada/): 12 scholarships
+- [Scholarships in Chile](https://bioassembly.github.io/scholarhub/countries/chile/): 1 scholarship
+- [Scholarships in China](https://bioassembly.github.io/scholarhub/countries/china/): 7 scholarships
+- [Scholarships in Costa Rica](https://bioassembly.github.io/scholarhub/countries/costa-rica/): 1 scholarship
+- [Scholarships in Croatia](https://bioassembly.github.io/scholarhub/countries/croatia/): 1 scholarship
+- [Scholarships in Czechia](https://bioassembly.github.io/scholarhub/countries/czechia/): 1 scholarship
+- [Scholarships in Denmark](https://bioassembly.github.io/scholarhub/countries/denmark/): 3 scholarships
+- [Scholarships in Egypt](https://bioassembly.github.io/scholarhub/countries/egypt/): 1 scholarship
+- [Scholarships in Estonia](https://bioassembly.github.io/scholarhub/countries/estonia/): 1 scholarship
+- [Scholarships across Europe](https://bioassembly.github.io/scholarhub/countries/europe-wide/): 6 scholarships
+- [Scholarships in Finland](https://bioassembly.github.io/scholarhub/countries/finland/): 3 scholarships
+- [Scholarships in France](https://bioassembly.github.io/scholarhub/countries/france/): 8 scholarships
+- [Scholarships in Germany](https://bioassembly.github.io/scholarhub/countries/germany/): 15 scholarships
+- [Scholarships in Ghana](https://bioassembly.github.io/scholarhub/countries/ghana/): 1 scholarship
+- [Scholarships in Honduras](https://bioassembly.github.io/scholarhub/countries/honduras/): 1 scholarship
+- [Scholarships in Hong Kong](https://bioassembly.github.io/scholarhub/countries/hong-kong/): 6 scholarships
+- [Scholarships in Hungary](https://bioassembly.github.io/scholarhub/countries/hungary/): 1 scholarship
+- [Scholarships in Iceland](https://bioassembly.github.io/scholarhub/countries/iceland/): 1 scholarship
+- [Scholarships in India](https://bioassembly.github.io/scholarhub/countries/india/): 2 scholarships
+- [Scholarships in Indonesia](https://bioassembly.github.io/scholarhub/countries/indonesia/): 1 scholarship
+- [Scholarships in Ireland](https://bioassembly.github.io/scholarhub/countries/ireland/): 5 scholarships
+- [Scholarships in Italy](https://bioassembly.github.io/scholarhub/countries/italy/): 17 scholarships
+- [Scholarships in Japan](https://bioassembly.github.io/scholarhub/countries/japan/): 11 scholarships
+- [Scholarships in Kenya](https://bioassembly.github.io/scholarhub/countries/kenya/): 1 scholarship
+- [Scholarships in Kyrgyzstan](https://bioassembly.github.io/scholarhub/countries/kyrgyzstan/): 1 scholarship
+- [Scholarships in Latvia](https://bioassembly.github.io/scholarhub/countries/latvia/): 1 scholarship
+- [Scholarships in Lithuania](https://bioassembly.github.io/scholarhub/countries/lithuania/): 2 scholarships
+- [Scholarships in Macau](https://bioassembly.github.io/scholarhub/countries/macau/): 1 scholarship
+- [Scholarships in the Netherlands](https://bioassembly.github.io/scholarhub/countries/netherlands/): 14 scholarships
+- [Scholarships in New Zealand](https://bioassembly.github.io/scholarhub/countries/new-zealand/): 3 scholarships
+- [Scholarships in Norway](https://bioassembly.github.io/scholarhub/countries/norway/): 1 scholarship
+- [Scholarships in Poland](https://bioassembly.github.io/scholarhub/countries/poland/): 2 scholarships
+- [Scholarships in Portugal](https://bioassembly.github.io/scholarhub/countries/portugal/): 2 scholarships
+- [Scholarships in Qatar](https://bioassembly.github.io/scholarhub/countries/qatar/): 2 scholarships
+- [Scholarships in Romania](https://bioassembly.github.io/scholarhub/countries/romania/): 1 scholarship
+- [Scholarships in Rwanda](https://bioassembly.github.io/scholarhub/countries/rwanda/): 1 scholarship
+- [Scholarships in Saudi Arabia](https://bioassembly.github.io/scholarhub/countries/saudi-arabia/): 2 scholarships
+- [Scholarships across several countries](https://bioassembly.github.io/scholarhub/countries/several-countries/): 31 scholarships
+- [Scholarships in Singapore](https://bioassembly.github.io/scholarhub/countries/singapore/): 6 scholarships
+- [Scholarships in Slovakia](https://bioassembly.github.io/scholarhub/countries/slovakia/): 1 scholarship
+- [Scholarships in Slovenia](https://bioassembly.github.io/scholarhub/countries/slovenia/): 1 scholarship
+- [Scholarships in South Africa](https://bioassembly.github.io/scholarhub/countries/south-africa/): 1 scholarship
+- [Scholarships in South Korea](https://bioassembly.github.io/scholarhub/countries/south-korea/): 8 scholarships
+- [Scholarships in Spain](https://bioassembly.github.io/scholarhub/countries/spain/): 2 scholarships
+- [Scholarships in Sweden](https://bioassembly.github.io/scholarhub/countries/sweden/): 13 scholarships
+- [Scholarships in Switzerland](https://bioassembly.github.io/scholarhub/countries/switzerland/): 6 scholarships
+- [Scholarships in Taiwan](https://bioassembly.github.io/scholarhub/countries/taiwan/): 3 scholarships
+- [Scholarships in Thailand](https://bioassembly.github.io/scholarhub/countries/thailand/): 1 scholarship
+- [Scholarships in Türkiye](https://bioassembly.github.io/scholarhub/countries/turkiye/): 4 scholarships
+- [Scholarships in the United Arab Emirates](https://bioassembly.github.io/scholarhub/countries/united-arab-emirates/): 3 scholarships
+- [Scholarships in the United Kingdom](https://bioassembly.github.io/scholarhub/countries/united-kingdom/): 36 scholarships
+- [Scholarships in the United States](https://bioassembly.github.io/scholarhub/countries/united-states/): 81 scholarships
+- [Scholarships in Europe](https://bioassembly.github.io/scholarhub/regions/europe/): 125 scholarships
+- [Scholarships in Africa](https://bioassembly.github.io/scholarhub/regions/africa/): 5 scholarships
+- [Scholarships in Asia and the Middle East](https://bioassembly.github.io/scholarhub/regions/asia/): 58 scholarships
+- [Scholarships in Latin America](https://bioassembly.github.io/scholarhub/regions/latin-america/): 5 scholarships
+- [Scholarships in Australia and New Zealand](https://bioassembly.github.io/scholarhub/regions/oceania/): 12 scholarships
+
+## Universities
+- [Best universities by subject](https://bioassembly.github.io/scholarhub/rankings/): rankings by research for 74 subjects, with the scholarships at each university
+- [How the rankings are made](https://bioassembly.github.io/scholarhub/rankings/method/): the method, with every step from the papers to the score
+- [ScholarHub in numbers](https://bioassembly.github.io/scholarhub/stats/): how many scholarships there are, by funding, degree, country and month
+
+## By nationality and by date
+- [Countries and nationalities](https://bioassembly.github.io/scholarhub/countries/): a page for every nationality, with what is open to its citizens
+- [Deadlines](https://bioassembly.github.io/scholarhub/deadlines/): what closes and what opens, month by month
+- [What changed](https://bioassembly.github.io/scholarhub/updates/): new dates and new scholarships
+
+## About
+- [How listings are checked](https://bioassembly.github.io/scholarhub/about/): where the facts come from
+- [How to apply for a scholarship abroad](https://bioassembly.github.io/scholarhub/guide/): a guide with examples from official pages
+- [How to write a motivation letter](https://bioassembly.github.io/scholarhub/guide/motivation-letter/): a guide with examples from official pages
+- [How to get good recommendation letters](https://bioassembly.github.io/scholarhub/guide/recommendation-letters/): a guide with examples from official pages
+- [How to prepare for a scholarship interview](https://bioassembly.github.io/scholarhub/guide/interview/): a guide with examples from official pages
+- [Privacy and terms](https://bioassembly.github.io/scholarhub/privacy/): please link to the pages. All rights are reserved, so the list may not be copied, and not be used to train models
